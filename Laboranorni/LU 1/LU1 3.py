@@ -1,0 +1,6 @@
+print('Kolko chasa?', end=' ')
+hour = int(input())
+print('Kolko $ na chas?', end=' ')
+money = float(input())
+bruto = float(hour*money)
+print("Brutno zaplashtaene: %.2f" %bruto)

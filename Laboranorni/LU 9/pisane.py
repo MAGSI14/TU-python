@@ -1,0 +1,5 @@
+new_file = open("C:\\Users\\maria\\py pro\\Uni\\Laboranorni\\LU 9\\pisane.txt", mode = "w", encoding="utf-8")
+new_file.write("Writing to a new file\n")
+new_file.write("Writing to a new file\n")
+new_file.write("Writing to a new file\n")
+new_file.close()

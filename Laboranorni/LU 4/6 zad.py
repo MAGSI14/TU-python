@@ -1,0 +1,11 @@
+available_products = set(input('Available products: ').split(' '))
+recepie_name = input('Enter the name of the recepie: ')
+n = int(input('Enter how many products are needed for the recepie: '))
+needed_products = set()
+print('Enter what products are needed for the recepie: ')
+for i in range(n):
+    e = input()
+    needed_products.add(e)
+print(f'There are {len(available_products)} products for {recepie_name}: {available_products}')
+print(f'You need to buy {len(needed_products - available_products)} product/s: {needed_products - available_products}')
+print(f'Unnecessery products: {available_products - needed_products}')
